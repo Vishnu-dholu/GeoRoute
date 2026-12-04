@@ -213,7 +213,6 @@ async function request<T>(path: string, body?: unknown): Promise<T> {
   return response.json() as Promise<T>;
 }
 
-export const calculateRoute = (req: RouteRequest) => request<RouteResponse>("/api/route", req);
 export const compareRoutes = (req: RouteRequest) => request<CompareResponse>("/api/routes/compare", req);
 export const getNearestNode = (coordinates: Coordinate) =>
   request<NearestNodeResult>("/api/nearest_node", { coordinates });

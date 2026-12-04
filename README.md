@@ -162,7 +162,6 @@ Set `GEOROUTE_GRAPH=data/koramangala.graphml` to develop against a small graph.
 | POST | `/api/nearest_node` | Snap a point onto the nearest road (offset in metres, UTM coordinates, road name) |
 | POST | `/api/route` | Multi-criteria route (`weights`, `closures`, `flood_scenario`, `algorithm`) |
 | POST | `/api/routes/compare` | Shortest / fastest / flood-safe / custom with trade-offs vs shortest |
-| POST | `/api/route/geojson` | Route as GeoJSON |
 | POST | `/api/closures/preview` | Road segments removed by clicked points, polygons and the flood scenario |
 | POST | `/api/isochrones` | Service areas (scenario and normal) |
 | POST | `/api/accessibility` | Facility coverage within N minutes, normal vs scenario |
