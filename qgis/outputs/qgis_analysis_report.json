@@ -1,0 +1,29 @@
+{
+  "qgis_version": "3.44.16",
+  "metric_crs": "EPSG:32643",
+  "road_network": {
+    "total_edges": 689025,
+    "total_nodes": 279566,
+    "physical_road_length_km": 26393.1,
+    "directed_edge_length_km": 49763.6,
+    "topology": {
+      "dead_ends": 79677,
+      "degree_2_nodes": 212,
+      "intersections_degree_3_plus": 199677
+    },
+    "top_highway_classes": {
+      "residential": 579734,
+      "tertiary": 64365,
+      "secondary": 18507,
+      "primary": 9970,
+      "living_street": 5811,
+      "unclassified": 5620,
+      "trunk": 2183,
+      "primary_link": 577
+    }
+  },
+  "flood_exposure": {
+    "edges_touching_high_or_very_high": 233836,
+    "share_pct": 33.94
+  }
+}

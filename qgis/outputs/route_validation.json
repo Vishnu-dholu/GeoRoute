@@ -1,0 +1,193 @@
+{
+  "summary": {
+    "pairs": 20,
+    "solved_by_qgis": 20,
+    "same_path_count": 20,
+    "median_abs_difference_pct": 0.104,
+    "max_abs_difference_pct": 0.282,
+    "median_hausdorff_m": 0.0,
+    "note": "QGIS measures planar length in EPSG:32643 while OSMnx stores geodesic length; the UTM scale factor near 77.6E (~1.0006) explains a systematic ~0.06% difference."
+  },
+  "pairs": [
+    {
+      "od_id": 1,
+      "app_distance_m": 6613.27,
+      "qgis_distance_m": 6600.07,
+      "difference_m": -13.2,
+      "difference_pct": -0.2,
+      "hausdorff_m": 0.15,
+      "same_path": true
+    },
+    {
+      "od_id": 2,
+      "app_distance_m": 8426.14,
+      "qgis_distance_m": 8430.52,
+      "difference_m": 4.38,
+      "difference_pct": 0.052,
+      "hausdorff_m": 0.25,
+      "same_path": true
+    },
+    {
+      "od_id": 3,
+      "app_distance_m": 5096.19,
+      "qgis_distance_m": 5090.66,
+      "difference_m": -5.53,
+      "difference_pct": -0.108,
+      "hausdorff_m": 0.0,
+      "same_path": true
+    },
+    {
+      "od_id": 4,
+      "app_distance_m": 8671.84,
+      "qgis_distance_m": 8673.88,
+      "difference_m": 2.04,
+      "difference_pct": 0.024,
+      "hausdorff_m": 0.0,
+      "same_path": true
+    },
+    {
+      "od_id": 5,
+      "app_distance_m": 8250.99,
+      "qgis_distance_m": 8252.94,
+      "difference_m": 1.95,
+      "difference_pct": 0.024,
+      "hausdorff_m": 0.2,
+      "same_path": true
+    },
+    {
+      "od_id": 6,
+      "app_distance_m": 4713.0,
+      "qgis_distance_m": 4702.99,
+      "difference_m": -10.01,
+      "difference_pct": -0.212,
+      "hausdorff_m": 0.42,
+      "same_path": true
+    },
+    {
+      "od_id": 7,
+      "app_distance_m": 7102.8,
+      "qgis_distance_m": 7084.42,
+      "difference_m": -18.38,
+      "difference_pct": -0.259,
+      "hausdorff_m": 0.0,
+      "same_path": true
+    },
+    {
+      "od_id": 8,
+      "app_distance_m": 3856.11,
+      "qgis_distance_m": 3845.25,
+      "difference_m": -10.86,
+      "difference_pct": -0.282,
+      "hausdorff_m": 0.0,
+      "same_path": true
+    },
+    {
+      "od_id": 9,
+      "app_distance_m": 5924.12,
+      "qgis_distance_m": 5923.13,
+      "difference_m": -0.99,
+      "difference_pct": -0.017,
+      "hausdorff_m": 0.23,
+      "same_path": true
+    },
+    {
+      "od_id": 10,
+      "app_distance_m": 7195.54,
+      "qgis_distance_m": 7199.26,
+      "difference_m": 3.72,
+      "difference_pct": 0.052,
+      "hausdorff_m": 0.0,
+      "same_path": true
+    },
+    {
+      "od_id": 11,
+      "app_distance_m": 2737.67,
+      "qgis_distance_m": 2734.93,
+      "difference_m": -2.74,
+      "difference_pct": -0.1,
+      "hausdorff_m": 0.0,
+      "same_path": true
+    },
+    {
+      "od_id": 12,
+      "app_distance_m": 8375.89,
+      "qgis_distance_m": 8358.26,
+      "difference_m": -17.63,
+      "difference_pct": -0.21,
+      "hausdorff_m": 0.02,
+      "same_path": true
+    },
+    {
+      "od_id": 13,
+      "app_distance_m": 8063.45,
+      "qgis_distance_m": 8052.14,
+      "difference_m": -11.31,
+      "difference_pct": -0.14,
+      "hausdorff_m": 0.0,
+      "same_path": true
+    },
+    {
+      "od_id": 14,
+      "app_distance_m": 7726.85,
+      "qgis_distance_m": 7727.81,
+      "difference_m": 0.96,
+      "difference_pct": 0.012,
+      "hausdorff_m": 0.23,
+      "same_path": true
+    },
+    {
+      "od_id": 15,
+      "app_distance_m": 3808.05,
+      "qgis_distance_m": 3798.5,
+      "difference_m": -9.55,
+      "difference_pct": -0.251,
+      "hausdorff_m": 0.0,
+      "same_path": true
+    },
+    {
+      "od_id": 16,
+      "app_distance_m": 9414.94,
+      "qgis_distance_m": 9404.42,
+      "difference_m": -10.52,
+      "difference_pct": -0.112,
+      "hausdorff_m": 0.0,
+      "same_path": true
+    },
+    {
+      "od_id": 17,
+      "app_distance_m": 7185.72,
+      "qgis_distance_m": 7168.73,
+      "difference_m": -16.99,
+      "difference_pct": -0.236,
+      "hausdorff_m": 0.0,
+      "same_path": true
+    },
+    {
+      "od_id": 18,
+      "app_distance_m": 8080.84,
+      "qgis_distance_m": 8079.81,
+      "difference_m": -1.03,
+      "difference_pct": -0.013,
+      "hausdorff_m": 0.01,
+      "same_path": true
+    },
+    {
+      "od_id": 19,
+      "app_distance_m": 7367.25,
+      "qgis_distance_m": 7365.96,
+      "difference_m": -1.29,
+      "difference_pct": -0.017,
+      "hausdorff_m": 0.0,
+      "same_path": true
+    },
+    {
+      "od_id": 20,
+      "app_distance_m": 7521.01,
+      "qgis_distance_m": 7523.25,
+      "difference_m": 2.24,
+      "difference_pct": 0.03,
+      "hausdorff_m": 0.0,
+      "same_path": true
+    }
+  ]
+}
