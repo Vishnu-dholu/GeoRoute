@@ -298,23 +298,6 @@ async def compare_routes(req: CompareRequest, request: Request):
     return {"routes": routes, "scenario": _closure_meta(closures, req, threshold)}
 
 
-@app.post("/api/route/geojson")
-async def export_route_geojson(req: RouteRequest, request: Request):
-    result = await calculate_route(req, request)
-    feature = {
-        "type": "Feature",
-        "geometry": {"type": "LineString", "coordinates": [[lon, lat] for lat, lon in result["coordinates"]]},
-        "properties": {
-            "distance_m": result["distance_m"],
-            "travel_time_s": result["travel_time_s"],
-            **{f"flood_{k}": v for k, v in result["flood"].items()},
-            **{k: v for k, v in result["metadata"].items() if not isinstance(v, dict)},
-            **{f"weight_{k}": v for k, v in result["metadata"]["weights"].items()},
-        },
-    }
-    return JSONResponse({"type": "FeatureCollection", "features": [feature]}, media_type="application/geo+json")
-
-
 @app.post("/api/criticality")
 async def criticality(req: CriticalityRequest, request: Request):
     """Close each sampled segment of the route in turn and measure the detour."""

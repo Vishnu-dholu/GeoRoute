@@ -64,13 +64,6 @@ def to_utm43n(lat: float, lon: float) -> tuple[float, float]:
     return float(easting), float(northing)
 
 
-def utm43n_distance_m(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
-    """Planar Euclidean distance in metres in EPSG:32643."""
-    e1, n1 = to_utm43n(lat1, lon1)
-    e2, n2 = to_utm43n(lat2, lon2)
-    return math.hypot(e2 - e1, n2 - n1)
-
-
 def haversine_distance(node1, node2, G):
     """Great-circle distance between two graph nodes in metres."""
     lat1 = math.radians(G.nodes[node1]["y"])
