@@ -1,0 +1,169 @@
+{
+  "grid": {
+    "crs": "EPSG:32643",
+    "cell_m": 30.0,
+    "bounds": [
+      754680.0,
+      1410630.0,
+      809490.0,
+      1461030.0
+    ],
+    "shape": [
+      1680,
+      1827
+    ]
+  },
+  "data_sources": {
+    "dem": "Copernicus GLO-30 DSM (ESA/Airbus), tiles N12/N13 E077",
+    "land_cover": "ESA WorldCover 2021 v200, tile N12E075",
+    "water": "OpenStreetMap natural=water/wetland, landuse=reservoir/basin, waterway=river/stream/canal/drain/ditch",
+    "roads": "OpenStreetMap drive network via OSMnx"
+  },
+  "factors": {
+    "distance_water_m_breaks": [
+      [
+        100,
+        5
+      ],
+      [
+        250,
+        4
+      ],
+      [
+        500,
+        3
+      ],
+      [
+        1000,
+        2
+      ]
+    ],
+    "relative_elevation_m_breaks": [
+      [
+        -8,
+        5
+      ],
+      [
+        -4,
+        4
+      ],
+      [
+        -1,
+        3
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "slope_deg_breaks": [
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        8,
+        2
+      ]
+    ],
+    "elevation_quintile_breaks_m": [
+      845.8,
+      874.6,
+      889.5,
+      904.9
+    ],
+    "impervious_fraction_breaks": [
+      0.1,
+      0.25,
+      0.5,
+      0.75
+    ]
+  },
+  "ahp": {
+    "factors": [
+      "distance_water",
+      "relative_elevation",
+      "elevation",
+      "slope",
+      "impervious"
+    ],
+    "matrix": [
+      [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        3.0
+      ],
+      [
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        2.0
+      ],
+      [
+        0.3333,
+        0.5,
+        1.0,
+        2.0,
+        1.0
+      ],
+      [
+        0.25,
+        0.3333,
+        0.5,
+        1.0,
+        0.5
+      ],
+      [
+        0.3333,
+        0.5,
+        1.0,
+        2.0,
+        1.0
+      ]
+    ],
+    "weights": {
+      "distance_water": 0.403,
+      "relative_elevation": 0.2444,
+      "elevation": 0.1367,
+      "slope": 0.0791,
+      "impervious": 0.1367
+    },
+    "lambda_max": 5.0331,
+    "consistency_index": 0.0083,
+    "consistency_ratio": 0.0074
+  },
+  "class_area_percent": {
+    "Very Low": 2.07,
+    "Low": 33.75,
+    "Moderate": 41.71,
+    "High": 21.57,
+    "Very High": 0.9
+  },
+  "road_exposure": {
+    "edges": 689025,
+    "edges_touching_high_or_very_high": 233836,
+    "edges_touching_high_pct": 33.94,
+    "cells_with_roads": 2677,
+    "road_km_physical": 24844.8,
+    "high_risk_road_km_physical": 6767.2
+  },
+  "validation": {
+    "reference_points": 12,
+    "radius_m": 200.0,
+    "hit_rate_high_or_very_high": 1.0,
+    "random_baseline_rate": 0.593,
+    "auc": 0.745,
+    "note": "Small reference set; replace with BBMP flood-vulnerable locations for a robust test."
+  }
+}

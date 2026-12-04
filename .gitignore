@@ -17,6 +17,7 @@ cache/
 *.shx
 *.dbf
 *.prj
+qgis/.qgis_profile/
 
 # Node
 node_modules/
@@ -33,3 +34,10 @@ Thumbs.db
 
 # Logs
 *.log
+# Generated rasters and large derived tables (rebuild with qgis/flood_susceptibility.py)
+*.tif
+backend/data/edge_flood_exposure.csv
+
+backend/data/*.graphml
+backend/data/*.gpkg
+qgis/data/*.gpkg

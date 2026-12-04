@@ -1,4 +1,3 @@
-
 import heapq
 import itertools
 import math
@@ -6,9 +5,8 @@ import statistics
 import time
 
 from app.routing import (
+    build_heuristic,
     find_nearest_node,
-    get_max_graph_speed,
-    haversine_distance,
     select_best_edge,
 )
 
@@ -105,7 +103,7 @@ def run_instrumented_search(
 
                 h = (
                     heuristic(v, end_node)
-                    if algorithm == "astar"
+                    if algorithm == "astar" and heuristic is not None
                     else 0.0
                 )
 
@@ -151,7 +149,6 @@ def calculate_path_metrics(G, path, weight):
     }
 
 
-
 def benchmark_algorithm(
     G,
     start_node,
@@ -170,26 +167,8 @@ def benchmark_algorithm(
         else "travel_time"
     )
 
-    # Configure heuristic outside the timed search
-    if algorithm == "astar":
-
-        if criteria == "distance":
-
-            def heuristic(u, v):
-                return haversine_distance(u, v, G)
-
-        else:
-
-            max_speed = get_max_graph_speed(G)
-
-            def heuristic(u, v):
-                return (
-                    haversine_distance(u, v, G)
-                    / max_speed
-                )
-
-    else:
-        heuristic = None
+    # Configure heuristic outside the timed search using shared factory
+    heuristic = build_heuristic(G, criteria) if algorithm == "astar" else None
 
     # ----------------------------------
     # 1. Warm-up run (not measured)

@@ -1,0 +1,197 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6762,
+     12.9279
+    ]
+   },
+   "properties": {
+    "name": "Bellandur Lake outflow area",
+    "model_index": 0.729,
+    "model_class": 4,
+    "class_name": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.74,
+     12.942
+    ]
+   },
+   "properties": {
+    "name": "Varthur Lake area",
+    "model_index": 0.844,
+    "model_class": 4,
+    "class_name": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6194,
+     12.9056
+    ]
+   },
+   "properties": {
+    "name": "Madiwala Lake area",
+    "model_index": 0.831,
+    "model_class": 4,
+    "class_name": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.641,
+     12.9205
+    ]
+   },
+   "properties": {
+    "name": "Agara Lake area",
+    "model_index": 0.829,
+    "model_class": 4,
+    "class_name": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6197,
+     12.9818
+    ]
+   },
+   "properties": {
+    "name": "Ulsoor Lake area",
+    "model_index": 0.761,
+    "model_class": 4,
+    "class_name": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5867,
+     13.0462
+    ]
+   },
+   "properties": {
+    "name": "Hebbal Lake area",
+    "model_index": 0.761,
+    "model_class": 4,
+    "class_name": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5735,
+     13.0095
+    ]
+   },
+   "properties": {
+    "name": "Sankey Tank area",
+    "model_index": 0.843,
+    "model_class": 4,
+    "class_name": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6788,
+     12.9154
+    ]
+   },
+   "properties": {
+    "name": "Kaikondrahalli Lake area",
+    "model_index": 0.871,
+    "model_class": 4,
+    "class_name": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5855,
+     12.8886
+    ]
+   },
+   "properties": {
+    "name": "Puttenahalli Lake area",
+    "model_index": 0.843,
+    "model_class": 4,
+    "class_name": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5963,
+     13.1007
+    ]
+   },
+   "properties": {
+    "name": "Yelahanka Lake area",
+    "model_index": 0.674,
+    "model_class": 4,
+    "class_name": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6238,
+     12.9177
+    ]
+   },
+   "properties": {
+    "name": "Silk Board junction",
+    "model_index": 0.892,
+    "model_class": 5,
+    "class_name": "Very High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6172,
+     12.9376
+    ]
+   },
+   "properties": {
+    "name": "Koramangala valley (ST Bed)",
+    "model_index": 0.836,
+    "model_class": 4,
+    "class_name": "High"
+   }
+  }
+ ]
+}
